@@ -1,8 +1,8 @@
 // MAIN + 2 BACKUP KEYS
 const apiKeys = [
-  "MAIN_KEY_HERE",
-  "BACKUP_KEY_1_HERE",
-  "BACKUP_KEY_2_HERE"
+  "761fce3563e8287488ef0c4e91b19eea",
+  "7f90943f245cd173cd269d3fa4dcd6b6",
+  "9fbfd906b932f9e9c4ec17718e50272f"
 ];
 
 const input = document.getElementById("cityInput");
